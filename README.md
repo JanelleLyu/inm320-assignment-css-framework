@@ -3,6 +3,9 @@
 A recreation of the "Dashboard" page from the INM 320 CSS Framework Figma
 design, built with **Bootstrap 5.3** and the **Sass** CSS precompiler.
 
+The Headless CMS assignment layer reads dashboard content from a local JSON
+file and renders the cards with vanilla JavaScript.
+
 ## Assignment changes applied
 
 - `Sales overview` and `Active Users` are **switched**: Sales overview is now
@@ -20,7 +23,22 @@ design, built with **Bootstrap 5.3** and the **Sass** CSS precompiler.
 | Mobile first responsive | Base rules target small screens, `@media (min-width: 992px)` adds the desktop layout |
 | CSS precompiler | Sass source in `src/assets/scss/`, compiled to `src/assets/css/main.css` |
 | Advanced Bootstrap components | Modal + form (`Add project`), offcanvas sidebar on mobile |
+| Read a JSON file with JS | `fetch("assets/data/dashboard.json")` in `src/assets/js/main.js` |
+| Populate info cards from JSON | KPI cards, Projects table and Orders overview list are rendered from the JSON data |
+| Loop over the data | `forEach` loops build the KPI cards, project rows and order items |
 | Remote repo | `https://github.com/JanelleLyu/inm320-assignment-css-framework` |
+
+## Headless CMS assignment (dynamic JSON content)
+
+- Data source: `src/assets/data/dashboard.json` holds three arrays —
+  `kpis`, `projects` and `orders`.
+- Loading method: the Fetch API reads the JSON file, `response.json()`
+  parses it, and `forEach` loops append the generated markup to the page.
+- Rendered sections: the four KPI cards, the Projects table rows and the
+  Orders overview list. The modal form still appends an extra project row
+  using the same row builder.
+- Run through the local server (`npm start`); opening `index.html` directly
+  with `file://` blocks the `fetch` request.
 
 ## How to run
 
@@ -49,6 +67,8 @@ src/
 └── assets/
     ├── css/
     │   └── main.css
+    ├── data/
+    │   └── dashboard.json
     ├── img/
     ├── js/
     │   └── main.js

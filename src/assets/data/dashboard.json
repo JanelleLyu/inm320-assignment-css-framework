@@ -1,0 +1,130 @@
+{
+  "kpis": [
+    {
+      "label": "Today's Revenue",
+      "value": "$53,000",
+      "delta": "+55%",
+      "trend": "is-up",
+      "icon": "assets/icons/kpi-wallet.svg",
+      "alt": "Wallet icon for today's revenue"
+    },
+    {
+      "label": "Today's Users",
+      "value": "2,300",
+      "delta": "+5%",
+      "trend": "is-up",
+      "icon": "assets/icons/kpi-users.svg",
+      "alt": "Group icon for today's users"
+    },
+    {
+      "label": "New Clients",
+      "value": "+3,052",
+      "delta": "-14%",
+      "trend": "is-down",
+      "icon": "assets/icons/kpi-clients.svg",
+      "alt": "Document icon for new clients"
+    },
+    {
+      "label": "Total Sales",
+      "value": "$173,000",
+      "delta": "+8%",
+      "trend": "is-up",
+      "icon": "assets/icons/kpi-sales.svg",
+      "alt": "Cart icon for total sales"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Chakra Soft UI Version",
+      "icon": "assets/icons/proj/proj-chakra-xd.svg",
+      "iconAlt": "Chakra Soft UI Version company mark",
+      "members": ["avatar-1.png", "avatar-2.png", "avatar-3.png", "avatar-4.png", "avatar-5.png"],
+      "budget": "$14,000",
+      "completion": 60
+    },
+    {
+      "name": "Add Progress Track",
+      "icon": "assets/icons/proj/proj-track.svg",
+      "iconAlt": "Add Progress Track company mark",
+      "members": ["avatar-1.png", "avatar-2.png"],
+      "budget": "$3,000",
+      "completion": 10
+    },
+    {
+      "name": "Fix Platform Errors",
+      "icon": "assets/icons/proj/proj-slack.svg",
+      "iconAlt": "Fix Platform Errors company mark",
+      "members": ["avatar-1.png", "avatar-2.png"],
+      "budget": "Not set",
+      "completion": 100
+    },
+    {
+      "name": "Launch our Mobile App",
+      "icon": "assets/icons/proj/proj-spotify.svg",
+      "iconAlt": "Launch our Mobile App company mark",
+      "members": ["avatar-1.png", "avatar-2.png", "avatar-3.png", "avatar-4.png"],
+      "budget": "$32,000",
+      "completion": 100
+    },
+    {
+      "name": "Add the New Pricing Page",
+      "icon": "assets/icons/proj/proj-sketch.svg",
+      "iconAlt": "Add the New Pricing Page company mark",
+      "members": ["avatar-1.png", "avatar-2.png", "avatar-3.png", "avatar-4.png", "avatar-5.png"],
+      "budget": "$400",
+      "completion": 25
+    },
+    {
+      "name": "Redesign New Online Shop",
+      "icon": "assets/icons/proj/proj-invision.svg",
+      "iconAlt": "Redesign New Online Shop company mark",
+      "members": ["avatar-1.png", "avatar-2.png"],
+      "budget": "$7,600",
+      "completion": 40
+    }
+  ],
+  "orders": [
+    {
+      "icon": "assets/icons/order/order-1.svg",
+      "alt": "Design change order icon",
+      "title": "$2400, Design changes",
+      "time": "22 DEC 7:20 PM",
+      "wide": false
+    },
+    {
+      "icon": "assets/icons/order/order-2.svg",
+      "alt": "New order icon",
+      "title": "New order #4219423",
+      "time": "21 DEC 11:21 PM",
+      "wide": false
+    },
+    {
+      "icon": "assets/icons/order/order-3.svg",
+      "alt": "Server payment order icon",
+      "title": "Server Payments for April",
+      "time": "21 DEC 9:28 PM",
+      "wide": false
+    },
+    {
+      "icon": "assets/icons/order/order-4.svg",
+      "alt": "Payment card order icon",
+      "title": "New card added for order #3210145",
+      "time": "20 DEC 3:52 PM",
+      "wide": false
+    },
+    {
+      "icon": "assets/icons/order/order-5.svg",
+      "alt": "Package order icon",
+      "title": "Unlock packages for Development",
+      "time": "19 DEC 11:35 PM",
+      "wide": false
+    },
+    {
+      "icon": "assets/icons/order/order-6.svg",
+      "alt": "New order icon",
+      "title": "New order #9851258",
+      "time": "18 DEC 4:41 PM",
+      "wide": true
+    }
+  ]
+}
