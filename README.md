@@ -17,7 +17,7 @@ file and renders the cards with vanilla JavaScript.
 
 | Requirement | Where |
 | --- | --- |
-| Consistent code style | 2-space indentation, lowercase file names, English comments |
+| Consistent code style | 2-space indentation, tag and all attributes on one line, lowercase file names, English comments |
 | Bootstrap framework | Grid, cards, table, progress bars, modal, form, offcanvas |
 | Modifying default Bootstrap design | `src/assets/scss/main.scss` overrides colours, radius, buttons, sidebar |
 | Mobile first responsive | Base rules target small screens, `@media (min-width: 992px)` adds the desktop layout |
